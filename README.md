@@ -42,6 +42,7 @@ I'm **Somesh M**, a Computer Science and Business Systems student passionate abo
 - Generates intelligent blueprints from plot dimensions
 - 2D CAD-like editor, 3D visualization, cost estimation
 - **Tech:** Next.js, TypeScript, Tailwind CSS, Prisma, AI APIs
+- [🔗 Live Demo](https://openblueprint.vercel.app/)
 
 ### 3. [DiagnoraX](https://github.com/Somesh4206/DiagnoraX-App) 🏥
 **AI Health Companion**

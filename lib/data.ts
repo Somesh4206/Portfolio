@@ -90,7 +90,10 @@ export const PROJECTS: Project[] = [
       "Natural-language AI design assistant",
       "RAG architectural knowledge assistant + export",
     ],
-    links: [{ label: "GitHub", href: "https://github.com/Somesh4206/OpenBlueprint" }],
+    links: [
+      { label: "GitHub", href: "https://github.com/Somesh4206/OpenBlueprint" },
+      { label: "Live Demo", href: "https://openblueprint.vercel.app/" },
+    ],
     screenshots: [
       { src: "/projects/openblueprint/workspace-2d.png", width: 1440, height: 900, alt: "OpenBlueprint interactive 2D blueprint editor" },
       { src: "/projects/openblueprint/workspace-3d.png", width: 1440, height: 900, alt: "OpenBlueprint 3D home visualization" },
