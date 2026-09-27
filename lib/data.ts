@@ -59,7 +59,7 @@ export const PROJECTS: Project[] = [
     ],
     links: [
       { label: "GitHub", href: "https://github.com/Somesh4206/SkillVision" },
-      { label: "Live Demo", href: "https://skillvisionai.onrender.com" },
+      { label: "Live Demo", href: "https://skillvisionai-ck9m.onrender.com" },
     ],
     screenshots: [
       { src: "/projects/skillvision-ai/dashboard-preview.jpg", width: 1376, height: 768, alt: "SkillVision placement cockpit and analytics dashboard" },

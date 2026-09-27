@@ -35,7 +35,7 @@ I'm **Somesh M**, a Computer Science and Business Systems student passionate abo
 - AI-powered career copilot with resume parsing, ATS scoring, and skill-gap analysis
 - Mock interviews, milestone roadmaps, and AI job matching
 - **Tech:** React, TypeScript, Express, Google Gemini API, RAG
-- [🔗 Live Demo](https://skillvisionai.onrender.com)
+- [🔗 Live Demo](https://skillvisionai-ck9m.onrender.com)
 
 ### 2. [OpenBlueprint](https://github.com/Somesh4206/OpenBlueprint) 🏠
 **AI-Powered Architectural Planning Platform**
