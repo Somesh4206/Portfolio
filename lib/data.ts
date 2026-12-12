@@ -203,7 +203,7 @@ export const PROJECTS: Project[] = [
     ],
     links: [
       { label: "GitHub", href: "https://github.com/Somesh4206/adventure-game" },
-      { label: "Live Demo", href: "https://adventure-game-navy.vercel.app" },
+      { label: "Live Demo", href: "https://text-adventuregame.vercel.app/game" },
     ],
     visual: "game",
   },

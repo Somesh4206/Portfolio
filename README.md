@@ -69,7 +69,7 @@ I'm **Somesh M**, a Computer Science and Business Systems student passionate abo
 **Full-Stack Text Adventure "The Archive"**
 - JWT authentication, achievements, leaderboard
 - **Tech:** Java, Spring Boot, React, MySQL
-- [🔗 Live Demo](https://adventure-game-navy.vercel.app)
+- [🔗 Live Demo](https://text-adventuregame.vercel.app/game)
 
 ## 💼 Experience
 
