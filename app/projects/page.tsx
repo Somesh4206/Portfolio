@@ -7,12 +7,12 @@ import Reveal from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Projects — Case Studies",
   description:
-    "Case studies of systems built by Somesh M: SkillVision AI, OpenBlueprint, DiagnoraX, JeduAI Connect, AppleSupport AI and more.",
+    "Case studies of systems built by Somesh M: SkillVision AI, OpenBlueprint, DiagnoraX, JeduAI Connect, SCRIPTXT and more.",
   alternates: { canonical: `${SITE.url}projects` },
   openGraph: {
     title: "Projects — Case Studies · Somesh M",
     description:
-      "Case studies of systems built by Somesh M: SkillVision AI, OpenBlueprint, DiagnoraX, JeduAI Connect, AppleSupport AI and more.",
+      "Case studies of systems built by Somesh M: SkillVision AI, OpenBlueprint, DiagnoraX, JeduAI Connect, SCRIPTXT and more.",
     url: `${SITE.url}projects`,
     type: "website",
   },

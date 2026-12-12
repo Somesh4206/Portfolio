@@ -30,7 +30,7 @@ export type Project = {
   features: string[];
   links: ProjectLink[];
   screenshots?: ProjectScreenshot[];
-  visual: "skillvision" | "blueprint" | "diagnorax" | "jedu" | "support" | "game";
+  visual: "skillvision" | "blueprint" | "diagnorax" | "jedu" | "scriptxt" | "game";
   note?: string;
 };
 
@@ -153,27 +153,32 @@ export const PROJECTS: Project[] = [
     visual: "jedu",
   },
   {
-    id: "applesupport-ai",
+    id: "scriptxt",
     index: "05",
-    name: "AppleSupport AI",
-    tagline: "AI Customer Support Intelligence",
+    name: "SCRIPTXT",
+    tagline: "Prompt-Powered Content Generator",
     description:
-      "An AI support-agent project that reconstructs customer-support conversations, retrieves relevant responses, classifies requests, and flags cases needing human escalation — with LLM evaluation and human validation.",
+      "A controlled, schema-enforced LLM content pipeline — not an open-ended chat wrapper — that converts a single campaign brief into five coordinated marketing deliverables: a LinkedIn post, an X thread, an Instagram caption, an SEO blog outline, and a 3–14 day multi-channel content calendar.",
     problem:
-      "Support teams drown in conversations with no systematic way to know what was asked, what worked, and what needs a human.",
+      "Marketing spans five channels, each with its own format, length limits, and rules — free-form AI chat output is unstructured and off-spec, and needs manual proofreading before it can be scheduled or exported.",
     solution:
-      "A retrieval pipeline over reconstructed conversations — TF-IDF baseline vs. embeddings, RAG retrieval, classification, and an explicit escalation policy, evaluated by LLMs and validated by humans.",
+      "SCRIPTXT runs one brief through versioned prompts and strict JSON schemas enforced by Gemini structured output and Pydantic v2 models, generating every channel in parallel with multi-model fallback — then scores each asset against 11 automated quality and safety guardrails, with in-browser editing and JSON/CSV export.",
     contribution:
-      "Built the conversation-reconstruction and retrieval pipeline, classification and escalation logic, and the evaluation harness.",
-    stack: ["Python", "Jupyter Notebook", "RAG", "Embeddings", "TF-IDF", "LLM Evaluation"],
+      "Built the modular Python pipeline and 7-tab Streamlit UI — input guardrails, versioned prompt/schema contracts, parallel multi-model generation with fallback, the 11-check quality layer, JSON/CSV exporters, a deterministic offline sample mode, and the evaluation harness.",
+    stack: ["Python", "Streamlit", "Google Gemini API", "Pydantic v2", "Pandas", "JSON Schema"],
     features: [
-      "Conversation reconstruction + classification",
-      "TF-IDF baseline vs. embeddings",
-      "RAG retrieval + escalation policy",
-      "LLM evaluation + human validation",
+      "One brief → LinkedIn, X, Instagram, blog + calendar",
+      "Schema-enforced structured LLM output",
+      "11 automated quality & safety guardrails",
+      "Parallel generation with multi-model fallback",
+      "Editable in UI + instant re-validation",
+      "JSON / CSV export · offline sample mode",
     ],
-    links: [{ label: "GitHub", href: "https://github.com/Somesh4206/Apple-Support-Agent" }],
-    visual: "support",
+    links: [
+      { label: "GitHub", href: "https://github.com/Somesh4206/Scriptxt" },
+      { label: "Live Demo", href: "https://scriptxt.streamlit.app/" },
+    ],
+    visual: "scriptxt",
   },
   {
     id: "adventure-game",

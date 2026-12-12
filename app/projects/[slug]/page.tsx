@@ -44,12 +44,14 @@ const EXTRA: Record<string, { flow: string[]; lessons: string[] }> = {
       "Automating attendance buys back teaching time.",
     ],
   },
-  "applesupport-ai": {
-    flow: ["Conversation", "Classification", "Retrieval", "AI response", "Escalation"],
+  scriptxt: {
+    flow: ["Campaign brief", "Input guardrails", "Prompt + schema contracts", "Parallel generation", "11 quality checks", "Edit + export"],
     lessons: [
-      "A TF-IDF baseline keeps embedding claims honest.",
-      "An explicit escalation policy beats a confident wrong answer.",
-      "Human validation belongs inside the pipeline, not after it.",
+      "Strict JSON schemas + Pydantic models beat free-form chat text — output stays parseable and on-spec per channel.",
+      "Platform-native prompts and word/character limits beat one generic prompt stretched across formats.",
+      "Automated guardrails — duplicate hooks, unsupported claims, PII, placeholders — catch what proofreading misses.",
+      "Multi-model fallback turns a single 429 rate limit from a hard failure into a retry.",
+      "A deterministic offline sample mode demos the full UI and exports without spending API quota.",
     ],
   },
   "adventure-game": {

@@ -4,7 +4,7 @@ import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 import { VISUALS, GameVisual } from "./ProjectVisuals";
 
-const DARK = new Set(["skillvision", "diagnorax", "support"]);
+const DARK = new Set(["skillvision", "diagnorax", "scriptxt"]);
 
 function Meta({ k, v, dark }: { k: string; v: string; dark: boolean }) {
   return (

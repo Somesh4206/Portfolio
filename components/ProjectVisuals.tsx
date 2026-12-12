@@ -99,18 +99,26 @@ export function JeduVisual() {
   );
 }
 
-export function SupportVisual() {
-  const steps = ["CUSTOMER", "CONVERSATION", "RETRIEVAL", "AI RESPONSE", "ESCALATION"];
+export function ScriptxtVisual() {
+  const channels = ["LINKEDIN POST", "X THREAD", "INSTAGRAM CAPTION", "BLOG OUTLINE", "3–14 DAY CALENDAR"];
   return (
-    <div aria-hidden="true" className="relative flex h-64 flex-col items-center justify-center overflow-hidden rounded-sm border border-linelt bg-[#1c130e] px-6 sm:h-80">
-      {steps.map((s, i) => (
-        <div key={s} className="flex flex-col items-center">
-          <p className={`border px-6 py-2 text-[12px] tracking-[0.22em] ${i === steps.length - 1 ? "border-clay bg-clay/15 text-latte" : "border-latte/25 text-latte/85"}`}>
-            {s}
+    <div aria-hidden="true" className="relative flex h-64 flex-col items-center justify-center overflow-hidden rounded-sm border border-linelt bg-[#1c130e] px-6 py-8 sm:h-80">
+      <p className="border border-clay bg-clay/15 px-6 py-2 text-[12px] tracking-[0.22em] text-latte">
+        1 CAMPAIGN BRIEF
+      </p>
+      <span className="my-2 text-latte/40">↓</span>
+      <div className="flex max-w-xl flex-wrap items-center justify-center gap-2">
+        {channels.map((c) => (
+          <p key={c} className="border border-latte/25 px-4 py-2 text-[11px] tracking-[0.18em] text-latte/85">
+            {c}
           </p>
-          {i < steps.length - 1 && <span aria-hidden="true" className="my-1 text-latte/40">↓</span>}
-        </div>
-      ))}
+        ))}
+      </div>
+      <span className="my-2 text-latte/40">↓</span>
+      <p className="border border-latte/25 px-6 py-2 text-center text-[11px] tracking-[0.18em] text-latte/85">
+        11 GUARDRAILS → EDIT → JSON / CSV EXPORT
+      </p>
+      <p className="label absolute bottom-4 left-5 text-latte/40">Fig. 05 — Content pipeline, conceptual</p>
     </div>
   );
 }
@@ -132,6 +140,6 @@ export const VISUALS = {
   blueprint: BlueprintVisual,
   diagnorax: DiagnoraXVisual,
   jedu: JeduVisual,
-  support: SupportVisual,
+  scriptxt: ScriptxtVisual,
   game: GameVisual,
 } as const;

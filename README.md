@@ -58,11 +58,12 @@ I'm **Somesh M**, a Computer Science and Business Systems student passionate abo
 - [🔗 Live Demo](https://jeduai-web.vercel.app/)
 - [📲 Download APK](https://jeduai-web.vercel.app/app/downloads/jeduai.apk)
 
-### 5. [AppleSupport AI](https://github.com/Somesh4206/Apple-Support-Agent) 🎧
-**AI Customer Support Intelligence**
-- RAG-based retrieval, conversation classification
-- Escalation policy with LLM evaluation
-- **Tech:** Python, Jupyter, RAG, Embeddings
+### 5. [SCRIPTXT](https://github.com/Somesh4206/Scriptxt) 📝
+**Prompt-Powered Content Generator**
+- One campaign brief → LinkedIn post, X thread, Instagram caption, SEO blog outline & 3–14 day content calendar
+- Schema-enforced Gemini pipeline with 11 automated quality & safety guardrails, editable UI, JSON/CSV export
+- **Tech:** Python, Streamlit, Google Gemini API, Pydantic v2, Pandas
+- [🔗 Live Demo](https://scriptxt.streamlit.app/)
 
 ### 6. [Adventure Game](https://github.com/Somesh4206/adventure-game) 🎮
 **Full-Stack Text Adventure "The Archive"**
