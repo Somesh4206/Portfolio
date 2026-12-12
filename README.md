@@ -50,12 +50,13 @@ I'm **Somesh M**, a Computer Science and Business Systems student passionate abo
 - Lab report analysis with Firebase integration
 - **Tech:** Flutter, Dart, React, Firebase, Google Gemini API
 
-### 4. [JeduAI Connect](https://github.com/Somesh4206/JeduAI) 📚
+### 4. [JeduAI Connect](https://github.com/Somesh4206/JeduAI-app) 📚
 **Multilingual Educational Platform**
 - AI-assisted attendance, translation, online classes
 - Role-based access for students, teachers, admins
 - **Tech:** Flutter, Dart, Firebase, AI APIs
-- [🔗 Live Demo](https://jeduai-connect.netlify.app)
+- [🔗 Live Demo](https://jeduai-web.vercel.app/)
+- [📲 Download APK](https://jeduai-web.vercel.app/app/downloads/jeduai.apk)
 
 ### 5. [AppleSupport AI](https://github.com/Somesh4206/Apple-Support-Agent) 🎧
 **AI Customer Support Intelligence**

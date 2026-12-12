@@ -146,9 +146,9 @@ export const PROJECTS: Project[] = [
       "Translation + multilingual learning",
     ],
     links: [
-      { label: "GitHub", href: "https://github.com/Somesh4206/JeduAI" },
-      { label: "Live Demo", href: "https://jeduai-connect.netlify.app" },
-      { label: "Android APK", href: "https://drive.usercontent.google.com/download?id=1HthWUYS96OI2fh8-SLpyDQl20pb59Ltc&export=download&authuser=0&confirm=t&uuid=8970889b-7c4c-4eff-8266-c136ddc01e45&at=AMrWOn0yi_Wc8XpUL59xFWtqWWvB%3A1789634457840" },
+      { label: "GitHub", href: "https://github.com/Somesh4206/JeduAI-app" },
+      { label: "Live Demo", href: "https://jeduai-web.vercel.app/" },
+      { label: "Android APK", href: "https://jeduai-web.vercel.app/app/downloads/jeduai.apk" },
     ],
     visual: "jedu",
   },
